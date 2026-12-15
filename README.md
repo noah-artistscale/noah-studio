@@ -23,7 +23,7 @@ Tu installes Noah Studio pour un artiste, souvent débutant. Tutoiement, phrases
 1. **Récupère le kit** dans `~/Documents/NoahStudio/.kit` :
    - Le dossier existe déjà : `git -C ~/Documents/NoahStudio/.kit pull`.
    - Le dossier existe sans `.git` (kit pris en zip) : retélécharge le zip et remplace le dossier `.kit`.
-   - Sinon : `git clone <lien de ce dépôt> ~/Documents/NoahStudio/.kit`. Pas de git (sur un Mac neuf, `git` ouvre une fenêtre « outils de développement » : ferme-la) : télécharge le zip du dépôt (`<lien>/archive/refs/heads/main.zip`) et décompresse-le à cet endroit.
+   - Sinon : `git clone https://github.com/noah-artistscale/noah-studio.git ~/Documents/NoahStudio/.kit`. Pas de git (sur un Mac neuf, `git` ouvre une fenêtre « outils de développement » : ferme-la) : télécharge le zip du dépôt (https://github.com/noah-artistscale/noah-studio/archive/refs/heads/main.zip) et décompresse-le à cet endroit.
 2. **Lance l'installeur en arrière-plan** (il télécharge environ 1 Go sur Windows, 2 à 3 Go sur Mac) et dis où il en est à chaque ligne `ETAPE` :
    - Windows : `powershell -ExecutionPolicy Bypass -File "$HOME\Documents\NoahStudio\.kit\install\install.ps1"`
    - Mac : `bash ~/Documents/NoahStudio/.kit/install/install.sh`
